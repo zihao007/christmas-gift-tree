@@ -1,12 +1,9 @@
 # 给小明同学的圣诞礼物树
 
-一张能送人的 3D 圣诞礼物树页面。单文件离线版，所有代码、字体和手势模型都内嵌在这个 HTML 里。
+在线打开：<https://zihao007.github.io/christmas-gift-tree/>
 
-- 在线打开：https://zihao007.github.io/christmas-gift-tree/
-- 离线使用：下载 [index.html](./index.html)，双击用 Chrome / Edge 打开即可。
+页面采用源码结构（HTML + JS 模块 + 按需加载的 3D / 手势资源），首屏只加载约 1 MB，手机打开更快；手势模型等大文件只在点「手势」时才加载。
 
-玩法：用鼠标或手势打开 → 拖动旋转、滚轮缩放 → 点树上相框拆礼物；「编辑祝福」可改收礼人、祝福语；「定制」里可以挂自己的礼物照片，并「生成专属文件」发给对方。
-
-手势识别需要 Chrome / Edge 与摄像头，在本机完成，不会上传画面。
-
-原项目：<https://github.com/cyberdaddyleo/Chrismas-gift-tree>（@赛博老爸）
+- 离线单文件版（13 MB，双击即开、手势也内嵌）在本地电脑另存，不在此仓库。
+- 手势识别需要 HTTPS（或 localhost）与摄像头，在本机完成，不会上传画面。
+- 仅做了个人化改动（收礼人「小明同学」、祝福语、默认壁炉客厅场景）；原项目：<https://github.com/cyberdaddyleo/Chrismas-gift-tree>（@赛博老爸）。
