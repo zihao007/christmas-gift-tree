@@ -2,8 +2,12 @@
 
 在线打开：<https://zihao007.github.io/christmas-gift-tree/>
 
-- 线上版把 3D 场景和交互打包进 index.html（约 0.9 MB，普通脚本，不用 ES 模块/importmap），微信、Safari、Chrome 都能直接打开。
-- 手势模型（WebAssembly + 手部模型，约 21 MB）放在 `lib/`、`models/`，只有点「手势」时才按需加载；不点就不下载。
-- 离线单文件版（13 MB，双击即开、手势资源全部内嵌）保存在本地电脑。
-- 手势识别需要 HTTPS（或 localhost）与摄像头，在本机完成，不会上传画面。
-- 个人化改动：收礼人「小明同学」、祝福语「天天开心，送你的增肌圣诞树」、默认「壁炉客厅」场景等。原项目：<https://github.com/cyberdaddyleo/Chrismas-gift-tree>（@赛博老爸）。
+整个页面就是一个约 **0.7 MB** 的 index.html：画面、字体、音乐全部内嵌，不用 ES 模块、不用额外下载，微信 / Safari / Chrome / 双击本地文件都能直接打开。
+
+- 收礼人：小明同学
+- 祝福语：天天开心，送你的增肌圣诞树
+- 默认场景：壁炉客厅（右侧「场景」还能切雪原 / 林间小屋 / 雪夜小镇）
+- 已去掉：手势控制、盲盒抽奖、男生版/女生版/宝宝版、预设礼物、底部作者署名、品牌标题、定制按钮
+- 「编辑祝福」仍可改祝福语、上传自己的礼物照片，并「生成专属文件」发给对方
+
+个人收藏用途。原项目：<https://github.com/cyberdaddyleo/Chrismas-gift-tree>（@赛博老爸）。
